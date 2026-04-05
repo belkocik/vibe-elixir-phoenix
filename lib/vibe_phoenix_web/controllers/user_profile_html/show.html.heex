@@ -1,0 +1,139 @@
+<Layouts.app flash={@flash} locale={@locale} current_user={@current_user}>
+  <.header>
+    {gettext("Your Profile")}
+    <:subtitle>{gettext("Manage account details, language, and timezone.")}</:subtitle>
+  </.header>
+
+  <div id="profile-summary" class="rounded-box border border-base-300 bg-base-100 p-4 space-y-2">
+    <div class="mb-4 flex items-center gap-4">
+      <%= if @avatar_url do %>
+        <img
+          src={@avatar_url}
+          alt={gettext("Current avatar")}
+          class="h-16 w-16 rounded-full border border-base-300 object-cover"
+        />
+      <% else %>
+        <div class="flex h-16 w-16 items-center justify-center rounded-full border border-base-300 bg-base-200">
+          <.icon name="hero-user-circle" class="size-10 text-base-content/60" />
+        </div>
+      <% end %>
+      <div>
+        <p class="text-sm font-semibold">{gettext("Avatar Upload")}</p>
+        <p class="text-xs text-base-content/70">
+          {gettext("Drag and drop an image here, or choose a file. Max 5 MB.")}
+        </p>
+      </div>
+    </div>
+
+    <.form
+      for={@avatar_form}
+      id="profile-avatar-form"
+      action={~p"/profile/avatar"}
+      method="post"
+      multipart
+      class="mb-4"
+    >
+      <div
+        id="profile-avatar-dropzone"
+        data-avatar-dropzone
+        data-input-id="profile-avatar-input"
+        data-empty-text={gettext("No file selected")}
+        data-selected-prefix={gettext("Selected file:")}
+        data-hint-idle={gettext("Drag and drop or click to browse")}
+        data-hint-active={gettext("Release to attach image")}
+        class="group rounded-2xl border border-base-300 bg-base-100 transition-all duration-200 ease-out"
+      >
+        <input
+          id="profile-avatar-input"
+          name="user[avatar]"
+          type="file"
+          accept=".jpg,.jpeg,.png,.webp,.gif"
+          class="sr-only"
+        />
+
+        <label
+          for="profile-avatar-input"
+          class="flex cursor-pointer items-center justify-between gap-4 px-4 py-3"
+        >
+          <div class="flex items-center gap-3">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-base-200 text-base-content/70">
+              <.icon name="hero-photo" class="size-5" />
+            </div>
+            <div>
+              <p class="text-sm font-semibold">{gettext("Choose image")}</p>
+              <p data-avatar-hint class="text-xs text-base-content/70">
+                {gettext("Drag and drop or click to browse")}
+              </p>
+            </div>
+          </div>
+          <span class="rounded-full border border-base-300 bg-base-200 px-3 py-1 text-xs font-semibold transition group-hover:border-primary/40 group-hover:bg-primary/10">
+            {gettext("Browse")}
+          </span>
+        </label>
+
+        <p
+          data-avatar-filename
+          class="border-t border-base-300 px-4 py-2 text-xs text-base-content/80"
+        >
+          {gettext("No file selected")}
+        </p>
+      </div>
+
+      <footer class="mt-3">
+        <.button>{gettext("Save avatar")}</.button>
+      </footer>
+    </.form>
+
+    <div class="flex flex-wrap items-center gap-2">
+      <span class="font-semibold">{gettext("Email")}:</span>
+      <button
+        type="button"
+        data-copy-email
+        data-copy-email-value={@user.email}
+        data-copy-label={gettext("Copy email")}
+        data-copied-label={gettext("Copied")}
+        data-copy-toast={gettext("Copied to clipboard")}
+        aria-label={gettext("Copy email")}
+        title={gettext("Copy email")}
+        class="group inline-flex items-center gap-2 rounded-lg border border-base-300 bg-base-100 px-2.5 py-1 text-sm text-base-content/90 transition hover:border-primary/50 hover:bg-primary/5"
+      >
+        <span data-copy-email-label class="break-all text-left">{@user.email}</span>
+        <span class="flex size-4 items-center justify-center text-base-content/60 transition group-hover:text-primary">
+          <span data-copy-icon>
+            <.icon name="hero-clipboard-document" class="size-4" />
+          </span>
+          <span data-copied-icon class="hidden">
+            <.icon name="hero-check" class="size-4 text-success" />
+          </span>
+        </span>
+      </button>
+    </div>
+    <p>
+      <span class="font-semibold">{gettext("Preferred language")}:</span> {@user.preferred_locale}
+    </p>
+    <p>
+      <span class="font-semibold">{gettext("Timezone")}:</span>
+      <span data-profile-timezone-value>{@user.timezone}</span>
+    </p>
+    <p>
+      <span class="font-semibold">{gettext("Member since")}:</span>
+      {@member_since_local} {@user.timezone}
+    </p>
+  </div>
+
+  <.form for={@form} id="profile-form" action={~p"/profile"} method="put">
+    <.input
+      field={@form[:preferred_locale]}
+      type="select"
+      label={gettext("Preferred language")}
+      options={@locale_options}
+    />
+    <p class="mt-2 text-sm text-base-content/70">
+      {gettext("Timezone is detected automatically from your browser after sign in.")}
+    </p>
+
+    <footer class="mt-4">
+      <.button variant="primary">{gettext("Save profile")}</.button>
+    </footer>
+  </.form>
+</Layouts.app>

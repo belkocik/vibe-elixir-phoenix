@@ -1,0 +1,30 @@
+<Layouts.app flash={@flash} locale={@locale} current_user={@current_user}>
+  <.header>
+    {gettext("Sign in")}
+    <:subtitle>{gettext("Use your credentials to access your account.")}</:subtitle>
+  </.header>
+
+  <.form for={@form} id="login-form" action={~p"/users/log_in"} method="post" novalidate>
+    <.input
+      field={@form[:email]}
+      type="email"
+      label={gettext("Email")}
+      autocomplete="email"
+      required
+    />
+    <.input
+      field={@form[:password]}
+      type="password"
+      label={gettext("Password")}
+      autocomplete="current-password"
+      required
+    />
+
+    <footer class="mt-4 flex items-center gap-3">
+      <.button variant="primary">{gettext("Log in")}</.button>
+      <.link navigate={~p"/users/register"} class="text-sm link link-hover">
+        {gettext("Need an account? Register")}
+      </.link>
+    </footer>
+  </.form>
+</Layouts.app>

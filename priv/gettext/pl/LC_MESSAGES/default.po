@@ -1,0 +1,545 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: pl\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10||n%100>=20) ? 1 : 2);\n"
+
+#: lib/vibe_phoenix_web/components/core_components.ex:368
+#, elixir-autogen, elixir-format
+msgid "Actions"
+msgstr "Akcje"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:203
+#: lib/vibe_phoenix_web/components/layouts.ex:215
+#, elixir-autogen, elixir-format
+msgid "Attempting to reconnect"
+msgstr "Próba ponownego połączenia"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:21
+#, elixir-autogen, elixir-format
+msgid "Avatar Upload"
+msgstr "Wgrywanie awatara"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:21
+#: lib/vibe_phoenix_web/live/post_live/show.ex:42
+#, elixir-autogen, elixir-format
+msgid "Body"
+msgstr "Treść"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:37
+#, elixir-autogen, elixir-format
+msgid "Cancel"
+msgstr "Anuluj"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:106
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:12
+#, elixir-autogen, elixir-format
+msgid "Current avatar"
+msgstr "Aktualny awatar"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:23
+#, elixir-autogen, elixir-format
+msgid "Drag and drop an image here, or choose a file. Max 5 MB."
+msgstr "Przeciągnij i upuść obraz tutaj albo wybierz plik. Maks. 5 MB."
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:61
+#, elixir-autogen, elixir-format
+msgid "Edit Post"
+msgstr "Edytuj post"
+
+#: lib/vibe_phoenix_web/live/post_live/show.ex:35
+#, elixir-autogen, elixir-format
+msgid "Edit post"
+msgstr "Edytuj post"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:129
+#, elixir-autogen, elixir-format
+msgid "File is too large"
+msgstr "Plik jest za duży"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:264
+#, elixir-autogen, elixir-format
+msgid "Language"
+msgstr "Język"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:75
+#, elixir-autogen, elixir-format
+msgid "New Post"
+msgstr "Nowy post"
+
+#: lib/vibe_phoenix_web/controllers/upload_controller.ex:12
+#: lib/vibe_phoenix_web/controllers/upload_controller.ex:23
+#: lib/vibe_phoenix_web/controllers/upload_controller.ex:28
+#: lib/vibe_phoenix_web/controllers/upload_controller.ex:32
+#, elixir-autogen, elixir-format
+msgid "Not found"
+msgstr "Nie znaleziono"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:124
+#, elixir-autogen, elixir-format
+msgid "Only images are allowed"
+msgstr "Dozwolone są tylko obrazy"
+
+#: lib/vibe_phoenix_web/live/post_live/show.ex:14
+#, elixir-autogen, elixir-format
+msgid "Post"
+msgstr "Post"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:123
+#, elixir-autogen, elixir-format
+msgid "Post changed in another tab. Review your changes before saving."
+msgstr "Post został zmieniony w innej karcie. Przejrzyj swoje zmiany przed zapisaniem."
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:169
+#, elixir-autogen, elixir-format
+msgid "Post created successfully"
+msgstr "Post został pomyślnie utworzony"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:146
+#, elixir-autogen, elixir-format
+msgid "Post updated successfully"
+msgstr "Post został pomyślnie zaktualizowany"
+
+#: lib/vibe_phoenix_web/live/post_live/show.ex:67
+#, elixir-autogen, elixir-format
+msgid "Post was deleted"
+msgstr "Post został usunięty"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:136
+#, elixir-autogen, elixir-format
+msgid "Post was deleted in another tab"
+msgstr "Post został usunięty w innej karcie"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:117
+#, elixir-autogen, elixir-format
+msgid "Post was updated in another tab"
+msgstr "Post został zaktualizowany w innej karcie"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:25
+#, elixir-autogen, elixir-format
+msgid "Save Post"
+msgstr "Zapisz post"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:24
+#, elixir-autogen, elixir-format
+msgid "Saving..."
+msgstr "Zapisywanie..."
+
+#: lib/vibe_phoenix_web/live/post_live/show.ex:55
+#, elixir-autogen, elixir-format
+msgid "Show Post"
+msgstr "Pokaż post"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:210
+#, elixir-autogen, elixir-format
+msgid "Something went wrong!"
+msgstr "Coś poszło nie tak!"
+
+#: lib/vibe_phoenix_web/live/post_live/show.ex:15
+#, elixir-autogen, elixir-format
+msgid "This is a post record from your database."
+msgstr "To rekord posta z Twojej bazy danych."
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:20
+#: lib/vibe_phoenix_web/live/post_live/show.ex:41
+#, elixir-autogen, elixir-format
+msgid "Title"
+msgstr "Tytuł"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:46
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:118
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:134
+#, elixir-autogen, elixir-format
+msgid "Upload failed"
+msgstr "Wysyłanie nie powiodło się"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:16
+#, elixir-autogen, elixir-format
+msgid "Use this form to manage post records in your database."
+msgstr "Użyj tego formularza, aby zarządzać rekordami postów w bazie danych."
+
+#: lib/vibe_phoenix_web/components/layouts.ex:198
+#, elixir-autogen, elixir-format
+msgid "We can't find the internet"
+msgstr "Nie możemy połączyć się z internetem"
+
+#: lib/vibe_phoenix_web/components/core_components.ex:74
+#, elixir-autogen, elixir-format
+msgid "close"
+msgstr "zamknij"
+
+#: lib/vibe_phoenix_web/controllers/error_html.ex:26
+#: lib/vibe_phoenix_web/controllers/error_json.ex:24
+#, elixir-autogen, elixir-format
+msgid "Internal Server Error"
+msgstr "Wewnętrzny błąd serwera"
+
+#: lib/vibe_phoenix_web/controllers/error_html.ex:25
+#: lib/vibe_phoenix_web/controllers/error_json.ex:23
+#, elixir-autogen, elixir-format
+msgid "Not Found"
+msgstr "Nie znaleziono"
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:101
+#, elixir-autogen, elixir-format
+msgid "Build rich, interactive web applications quickly, with less code and fewer moving parts. Join our growing community of developers using Phoenix to craft APIs, HTML5 apps and more, for fun or at scale."
+msgstr "Buduj szybko bogate, interaktywne aplikacje webowe, używając mniej kodu i mniejszej liczby zależności. Dołącz do rosnącej społeczności programistów korzystających z Phoenix do tworzenia API, aplikacji HTML5 i nie tylko - hobbystycznie lub na dużą skalę."
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:173
+#, elixir-autogen, elixir-format
+msgid "Changelog"
+msgstr "Dziennik zmian"
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:235
+#, elixir-autogen, elixir-format
+msgid "Deploy your application"
+msgstr "Wdróż swoją aplikację"
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:190
+#, elixir-autogen, elixir-format
+msgid "Discuss on the Elixir Forum"
+msgstr "Dyskutuj na Elixir Forum"
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:125
+#, elixir-autogen, elixir-format
+msgid "Guides & Docs"
+msgstr "Przewodniki i dokumentacja"
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:205
+#, elixir-autogen, elixir-format
+msgid "Join our Discord server"
+msgstr "Dołącz do naszego serwera Discord"
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:220
+#, elixir-autogen, elixir-format
+msgid "Join us on Slack"
+msgstr "Dołącz do nas na Slacku"
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:98
+#, elixir-autogen, elixir-format
+msgid "Peace of mind from prototype to production."
+msgstr "Spokój ducha od prototypu po produkcję."
+
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:143
+#, elixir-autogen, elixir-format
+msgid "Source Code"
+msgstr "Kod źródłowy"
+
+#: lib/vibe_phoenix_web/controllers/user_registration_controller.ex:30
+#, elixir-autogen, elixir-format
+msgid "Account created successfully"
+msgstr "Konto zostało pomyślnie utworzone"
+
+#: lib/vibe_phoenix_web/controllers/user_registration_html/new.html.heex:36
+#, elixir-autogen, elixir-format
+msgid "Already have an account? Log in"
+msgstr "Masz już konto? Zaloguj się"
+
+#: lib/vibe_phoenix_web/controllers/user_registration_html/new.html.heex:3
+#, elixir-autogen, elixir-format
+msgid "Create an account"
+msgstr "Utwórz konto"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:88
+#: lib/vibe_phoenix_web/controllers/user_registration_html/new.html.heex:11
+#: lib/vibe_phoenix_web/controllers/user_session_html/new.html.heex:11
+#, elixir-autogen, elixir-format
+msgid "Email"
+msgstr "E-mail"
+
+#: lib/vibe_phoenix_web/controllers/user_session_controller.ex:28
+#, elixir-autogen, elixir-format
+msgid "Invalid email or password"
+msgstr "Nieprawidłowy e-mail lub hasło"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:132
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:89
+#: lib/vibe_phoenix_web/controllers/user_session_html/new.html.heex:24
+#, elixir-autogen, elixir-format
+msgid "Log in"
+msgstr "Zaloguj się"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:122
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:73
+#, elixir-autogen, elixir-format
+msgid "Log out"
+msgstr "Wyloguj się"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:4
+#, elixir-autogen, elixir-format
+msgid "Manage account details, language, and timezone."
+msgstr "Zarządzaj danymi konta, językiem i strefą czasową."
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:119
+#, elixir-autogen, elixir-format
+msgid "Member since"
+msgstr "Użytkownik od"
+
+#: lib/vibe_phoenix_web/controllers/user_session_html/new.html.heex:26
+#, elixir-autogen, elixir-format
+msgid "Need an account? Register"
+msgstr "Nie masz konta? Zarejestruj się"
+
+#: lib/vibe_phoenix_web/controllers/user_registration_html/new.html.heex:18
+#: lib/vibe_phoenix_web/controllers/user_session_html/new.html.heex:18
+#, elixir-autogen, elixir-format
+msgid "Password"
+msgstr "Hasło"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:112
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:128
+#: lib/vibe_phoenix_web/controllers/user_registration_html/new.html.heex:25
+#, elixir-autogen, elixir-format
+msgid "Preferred language"
+msgstr "Preferowany język"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:118
+#: lib/vibe_phoenix_web/components/layouts.ex:160
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:64
+#, elixir-autogen, elixir-format
+msgid "Profile"
+msgstr "Profil"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:29
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:111
+#, elixir-autogen, elixir-format
+msgid "Profile updated successfully"
+msgstr "Profil został pomyślnie zaktualizowany"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:129
+#: lib/vibe_phoenix_web/controllers/page_html/home.html.heex:81
+#: lib/vibe_phoenix_web/controllers/user_registration_html/new.html.heex:34
+#, elixir-autogen, elixir-format
+msgid "Register"
+msgstr "Zarejestruj się"
+
+#: lib/vibe_phoenix_web/controllers/user_registration_html/new.html.heex:4
+#, elixir-autogen, elixir-format
+msgid "Register to manage your profile and preferences."
+msgstr "Zarejestruj się, aby zarządzać profilem i preferencjami."
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:136
+#, elixir-autogen, elixir-format
+msgid "Save profile"
+msgstr "Zapisz profil"
+
+#: lib/vibe_phoenix_web/controllers/user_session_html/new.html.heex:3
+#, elixir-autogen, elixir-format
+msgid "Sign in"
+msgstr "Logowanie"
+
+#: lib/vibe_phoenix_web/controllers/user_session_controller.ex:23
+#, elixir-autogen, elixir-format
+msgid "Signed in successfully"
+msgstr "Pomyślnie zalogowano"
+
+#: lib/vibe_phoenix_web/controllers/user_session_controller.ex:36
+#, elixir-autogen, elixir-format
+msgid "Signed out successfully"
+msgstr "Pomyślnie wylogowano"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:115
+#, elixir-autogen, elixir-format
+msgid "Timezone"
+msgstr "Strefa czasowa"
+
+#: lib/vibe_phoenix_web/controllers/user_session_html/new.html.heex:4
+#, elixir-autogen, elixir-format
+msgid "Use your credentials to access your account."
+msgstr "Użyj swoich danych logowania, aby uzyskać dostęp do konta."
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:179
+#: lib/vibe_phoenix_web/live/user_auth.ex:22
+#: lib/vibe_phoenix_web/user_auth.ex:47
+#, elixir-autogen, elixir-format
+msgid "You must log in to access this page."
+msgstr "Aby uzyskać dostęp do tej strony, musisz się zalogować."
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:3
+#, elixir-autogen, elixir-format
+msgid "Your Profile"
+msgstr "Twój profil"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:66
+#: lib/vibe_phoenix_web/controllers/user_profile_controller.ex:73
+#, elixir-autogen, elixir-format
+msgid "Invalid timezone"
+msgstr "Nieprawidłowa strefa czasowa"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:132
+#: lib/vibe_phoenix_web/controllers/user_registration_html/new.html.heex:30
+#, elixir-autogen, elixir-format
+msgid "Timezone is detected automatically from your browser after sign in."
+msgstr "Strefa czasowa jest wykrywana automatycznie z przeglądarki po zalogowaniu."
+
+#: lib/vibe_phoenix_web/components/layouts.ex:101
+#, elixir-autogen, elixir-format
+msgid "Open user menu"
+msgstr "Otwórz menu użytkownika"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:83
+#, elixir-autogen, elixir-format
+msgid "Save avatar"
+msgstr "Zapisz awatar"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:70
+#, elixir-autogen, elixir-format
+msgid "Browse"
+msgstr "Przeglądaj"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:63
+#, elixir-autogen, elixir-format
+msgid "Choose image"
+msgstr "Wybierz obraz"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:42
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:65
+#, elixir-autogen, elixir-format
+msgid "Drag and drop or click to browse"
+msgstr "Przeciągnij i upuść albo kliknij, aby wybrać"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:40
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:78
+#, elixir-autogen, elixir-format
+msgid "No file selected"
+msgstr "Nie wybrano pliku"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:43
+#, elixir-autogen, elixir-format
+msgid "Release to attach image"
+msgstr "Puść, aby dodać obraz"
+
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:41
+#, elixir-autogen, elixir-format
+msgid "Selected file:"
+msgstr "Wybrany plik:"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:78
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:94
+#, elixir-autogen, elixir-format
+msgid "Copied"
+msgstr "Skopiowano"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:77
+#: lib/vibe_phoenix_web/components/layouts.ex:80
+#: lib/vibe_phoenix_web/components/layouts.ex:81
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:93
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:96
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:97
+#, elixir-autogen, elixir-format
+msgid "Copy email"
+msgstr "Kopiuj e-mail"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:79
+#: lib/vibe_phoenix_web/controllers/user_profile_html/show.html.heex:95
+#, elixir-autogen, elixir-format
+msgid "Copied to clipboard"
+msgstr "Skopiowano do schowka"
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:33
+#, elixir-autogen, elixir-format
+msgid "All posts"
+msgstr "Wszystkie posty"
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:63
+#: lib/vibe_phoenix_web/live/post_live/show.ex:43
+#, elixir-autogen, elixir-format
+msgid "Author"
+msgstr "Autor"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:156
+#: lib/vibe_phoenix_web/live/post_live/index.ex:19
+#, elixir-autogen, elixir-format
+msgid "Create Post"
+msgstr "Utwórz post"
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:16
+#, elixir-autogen, elixir-format
+msgid "Discover posts from all users or only the ones you follow."
+msgstr "Przeglądaj posty wszystkich użytkowników albo tylko tych, których obserwujesz."
+
+#: lib/vibe_phoenix_web/components/layouts.ex:152
+#: lib/vibe_phoenix_web/live/post_live/index.ex:15
+#: lib/vibe_phoenix_web/live/post_live/index.ex:111
+#, elixir-autogen, elixir-format
+msgid "Feed"
+msgstr "Feed"
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:194
+#, elixir-autogen, elixir-format
+msgid "Follow"
+msgstr "Obserwuj"
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:44
+#, elixir-autogen, elixir-format
+msgid "Following"
+msgstr "Obserwowani"
+
+#: lib/vibe_phoenix_web/components/layouts.ex:148
+#, elixir-autogen, elixir-format
+msgid "Navigation"
+msgstr "Nawigacja"
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:53
+#, elixir-autogen, elixir-format
+msgid "No posts in this feed yet."
+msgstr "Brak postów w tym feedzie."
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:95
+#, elixir-autogen, elixir-format
+msgid "Open post"
+msgstr "Otwórz post"
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:194
+#, elixir-autogen, elixir-format
+msgid "Unfollow"
+msgstr "Przestań obserwować"
+
+#: lib/vibe_phoenix_web/live/post_live/index.ex:200
+#: lib/vibe_phoenix_web/live/post_live/show.ex:90
+#, elixir-autogen, elixir-format
+msgid "Unknown"
+msgstr "Nieznany"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:66
+#: lib/vibe_phoenix_web/live/post_live/form.ex:157
+#, elixir-autogen, elixir-format
+msgid "You can edit only your own posts"
+msgstr "Możesz edytować tylko własne posty"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:33
+#: lib/vibe_phoenix_web/live/post_live/show.ex:26
+#, elixir-autogen, elixir-format
+msgid "Are you sure?"
+msgstr "Czy na pewno?"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:35
+#: lib/vibe_phoenix_web/live/post_live/show.ex:28
+#, elixir-autogen, elixir-format
+msgid "Delete post"
+msgstr "Usuń post"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:96
+#: lib/vibe_phoenix_web/live/post_live/show.ex:78
+#, elixir-autogen, elixir-format
+msgid "Post deleted successfully"
+msgstr "Post został pomyślnie usunięty"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:100
+#: lib/vibe_phoenix_web/live/post_live/show.ex:82
+#, elixir-autogen, elixir-format
+msgid "Unable to delete post"
+msgstr "Nie udało się usunąć posta"
+
+#: lib/vibe_phoenix_web/live/post_live/form.ex:103
+#: lib/vibe_phoenix_web/live/post_live/show.ex:85
+#, elixir-autogen, elixir-format
+msgid "You can delete only your own posts"
+msgstr "Możesz usuwać tylko własne posty"

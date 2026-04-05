@@ -1,0 +1,40 @@
+<Layouts.app flash={@flash} locale={@locale} current_user={@current_user}>
+  <.header>
+    {gettext("Create an account")}
+    <:subtitle>{gettext("Register to manage your profile and preferences.")}</:subtitle>
+  </.header>
+
+  <.form for={@form} id="registration-form" action={~p"/users/register"} method="post" novalidate>
+    <.input
+      field={@form[:email]}
+      type="email"
+      label={gettext("Email")}
+      autocomplete="email"
+      required
+    />
+    <.input
+      field={@form[:password]}
+      type="password"
+      label={gettext("Password")}
+      autocomplete="new-password"
+      required
+    />
+    <.input
+      field={@form[:preferred_locale]}
+      type="select"
+      label={gettext("Preferred language")}
+      options={@locale_options}
+    />
+
+    <p class="text-sm text-base-content/70">
+      {gettext("Timezone is detected automatically from your browser after sign in.")}
+    </p>
+
+    <footer class="mt-4 flex items-center gap-3">
+      <.button variant="primary">{gettext("Register")}</.button>
+      <.link navigate={~p"/users/log_in"} class="text-sm link link-hover">
+        {gettext("Already have an account? Log in")}
+      </.link>
+    </footer>
+  </.form>
+</Layouts.app>
